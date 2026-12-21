@@ -1,9 +1,9 @@
 {
-    "versionCode":  4,
-    "versionName":  "1.0.3",
-    "apkUrl":  "https://api.github.com/repos/LEILIN-ace/tiku-review-updates/releases/assets/918420750",
-    "sha256":  "080538265902c17cfba56a450649ff6fee1286b504e53d579aa5082bae676a10",
+    "versionCode":  5,
+    "versionName":  "1.0.4",
+    "apkUrl":  "https://api.github.com/repos/LEILIN-ace/tiku-review-updates/releases/assets/918444201",
+    "sha256":  "87744e1d0fe4500e10f31cf1564ffd4e83e20b66131fda221507848c137f6180",
     "apkSize":  157110,
-    "publishedAt":  "2026-12-21T23:23:17Z",
-    "notes":  "验证 GitHub API 更新通道：检查、下载、签名校验与安装。"
+    "publishedAt":  "2026-12-21T23:30:00Z",
+    "notes":  "修复部分机型更新包签名读取兼容性，完善 GitHub API 更新通道。"
 }
