@@ -1,0 +1,9 @@
+{
+    "versionCode":  3,
+    "versionName":  "1.0.2",
+    "apkUrl":  "https://api.github.com/repos/LEILIN-ace/tiku-review-updates/releases/assets/918410133",
+    "sha256":  "d730652cd2cb79110dfb21c526e61db9463ea73a153ecb1642a665b2bb06f23f",
+    "apkSize":  157110,
+    "publishedAt":  "2026-12-21T23:20:16Z",
+    "notes":  "更新通道切换到 GitHub API，降低对 github.com 下载域名的依赖；继续使用 SHA-256 和签名校验。"
+}
