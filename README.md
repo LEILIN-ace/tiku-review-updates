@@ -1,2 +1,12 @@
-# tiku-review-updates
-TikuReviewAssistant Android update assets (APK and update manifest only)
+# 题库复习助手 · 安卓更新仓库
+
+这里托管「题库复习助手」安卓版的更新资产，不包含题库数据、学习进度、签名密钥或源码。
+
+- 最新安装包与版本说明：<https://github.com/LEILIN-ace/tiku-review-updates/releases/latest>
+- 更新清单：`update.json`（仓库主分支，同时也会作为 Release 资产上传）
+
+App 检查更新时，会从 GitHub API 读取清单，并从 GitHub Release 资产下载签名 APK，校验 SHA-256 和签名后再交给系统安装器确认。接收者不需要 GitHub 账号；在「我的」页面可以手动检查更新，也可以打开「自动检查更新」。
+
+首次安装或更新时，Android 会要求允许本应用安装未知应用。部分机型在交给系统安装器前会显示一次「打开方式」，请选择系统的「软件包安装程序」；勾选「设为默认」后通常不会再询问。
+
+请使用最新版本。早期测试版本仅用于联调，不保证可以从旧版本自动升级。
