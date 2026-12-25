@@ -1,9 +1,9 @@
 {
-    "versionCode":  7,
-    "versionName":  "1.0.6",
-    "apkUrl":  "https://api.github.com/repos/LEILIN-ace/tiku-review-updates/releases/assets/941726758",
-    "sha256":  "02aae1270280fdf1a3e67ec1c42e0827a19f0e176018012949dcf1c1bf5da8e9",
+    "versionCode":  8,
+    "versionName":  "1.0.7",
+    "apkUrl":  "https://api.github.com/repos/LEILIN-ace/tiku-review-updates/releases/assets/941734012",
+    "sha256":  "6efe9ff9d88e9a13bcf477ee2f6a316c8f353bb752d463a62a9194fcff987ce3",
     "apkSize":  169472,
-    "publishedAt":  "2026-12-25T17:02:30Z",
-    "notes":  "新增手机题库同步：电脑扩展一键把题库加密发布到 GitHub；手机 App 可检查题库更新，先看差异，确认后导入并保留进度。"
+    "publishedAt":  "2026-12-25T17:04:00Z",
+    "notes":  "完善手机题库同步：保留待导入提醒、自动重新检查；电脑扩展一键加密发布，手机确认导入。"
 }
